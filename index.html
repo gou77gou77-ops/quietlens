@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuietLens 개인정보처리방침 · Privacy Policy</title>
+<style>
+  :root { --bg:#0F1B3D; --card:#17264F; --text:#E8EDF7; --muted:#A9B5CF; --mint:#4FE3C1; --line:#2A3A66; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans JP","Hiragino Sans",sans-serif;
+    line-height:1.7; font-size:16px; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  header h1 { font-size:26px; margin:0 0 4px; }
+  header p { color:var(--muted); margin:0 0 24px; font-size:14px; }
+  .tabs { display:flex; gap:8px; margin-bottom:24px; flex-wrap:wrap; }
+  .tabs button { background:var(--card); color:var(--text); border:1px solid var(--line);
+    border-radius:999px; padding:8px 16px; font-size:15px; cursor:pointer; }
+  .tabs button[aria-selected="true"] { background:var(--mint); color:#0F1B3D; border-color:var(--mint); font-weight:700; }
+  section.lang { display:none; }
+  section.lang.active { display:block; }
+  h2 { font-size:19px; margin:32px 0 8px; color:var(--mint); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin:12px 0; }
+  table { width:100%; border-collapse:collapse; font-size:14.5px; }
+  th, td { text-align:left; vertical-align:top; padding:10px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  a { color:var(--mint); }
+  ul { padding-left:20px; }
+  code { background:#0B1430; padding:1px 6px; border-radius:4px; font-size:13px; word-break:break-all; }
+  .meta { color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>QuietLens</h1>
+    <p>개인정보처리방침 · プライバシーポリシー · Privacy Policy</p>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" data-lang="ko" aria-selected="true">한국어</button>
+    <button role="tab" data-lang="ja" aria-selected="false">日本語</button>
+    <button role="tab" data-lang="en" aria-selected="false">English</button>
+  </div>
+
+  <!-- ========== 한국어 ========== -->
+  <section class="lang active" id="ko" lang="ko">
+    <p class="meta">시행일: 2026년 12월 13일</p>
+    <p>susuim(이하 "개발자")은 Android 앱 QuietLens(패키지명 <code>com.susuim.quietlens</code>, 이하 "앱")를 제공하며, 이용자의 개인정보를 소중히 다룹니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
+
+    <h2>1. 요약</h2>
+    <div class="card">
+      <ul>
+        <li>앱에는 회원가입·로그인이 없으며, 개발자는 이용자의 개인정보를 수집하거나 서버로 전송하지 않습니다.</li>
+        <li>앱 설정은 이용자의 기기 안에만 저장됩니다.</li>
+        <li>앱은 무료이며 Google AdMob 광고를 표시합니다. 광고를 위해 Google이 광고 ID 등 일부 정보를 수집할 수 있습니다.</li>
+      </ul>
+    </div>
+
+    <h2>2. 기기 안에서만 처리하는 정보</h2>
+    <p>아래 정보는 앱 기능에 필요한 범위에서 기기 안에서만 사용되며, 개발자에게 전송되지 않습니다.</p>
+    <table>
+      <tr><th>정보</th><th>용도</th></tr>
+      <tr><td>앱 설정 (자동 무음 켜짐 여부, 낮출 소리 종류, 이어폰·통화 예외, 테마, 언어, 무음 촬영 상태)</td><td>설정 유지</td></tr>
+      <tr><td>소리를 낮추기 전의 음량·벨소리 모드</td><td>카메라 사용이 끝난 뒤 원래 소리로 복구</td></tr>
+      <tr><td>카메라 사용 중 여부 (어떤 카메라가 열리고 닫혔는지에 대한 신호)</td><td>카메라를 쓰는 동안에만 소리를 낮추기. 앱은 카메라 화면이나 사진에 접근하지 않습니다.</td></tr>
+      <tr><td>현재 화면에 열린 앱의 이름 (선택 권한인 '사용 정보 접근'을 허용한 경우에만)</td><td>카메라를 쓰는 앱이 카메라 앱인지 확인. 저장하거나 전송하지 않습니다.</td></tr>
+      <tr><td>기기의 OS 빌드 정보</td><td>OS 업데이트 후 셔터음 설정이 원래대로 돌아갔는지 확인해 알림</td></tr>
+    </table>
+
+    <h2>3. 권한</h2>
+    <table>
+      <tr><th>권한</th><th>용도</th></tr>
+      <tr><td>방해 금지 접근</td><td>카메라 사용 중 벨소리 모드 변경</td></tr>
+      <tr><td>알림</td><td>자동 무음 상태 표시, 셔터음 설정 변경 안내</td></tr>
+      <tr><td>포그라운드 서비스, 부팅 완료 수신</td><td>카메라 사용 감지 유지, 재부팅 후 소리 복구</td></tr>
+      <tr><td>사용 정보 접근 (선택)</td><td>카메라 앱인지 확인하는 정확도 향상</td></tr>
+      <tr><td>Shizuku 연동 (선택)</td><td>이용자가 직접 실행한 경우에만, 기기의 셔터음 강제 설정 한 가지(<code>csc_pref_camera_forced_shuttersound_key</code>)를 바꾸는 데 사용. 다른 명령은 실행하지 않습니다.</td></tr>
+      <tr><td>인터넷, 광고 ID</td><td>Google AdMob 광고 표시</td></tr>
+    </table>
+
+    <h2>4. 광고 (Google AdMob)</h2>
+    <p>앱은 Google LLC의 AdMob으로 광고를 표시합니다. 이 과정에서 Google은 광고 ID, IP 주소, 기기 정보, 광고 조회·클릭 정보 등을 수집·이용할 수 있으며, 그 처리는 Google의 정책을 따릅니다.</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google이 파트너 사이트·앱의 정보를 사용하는 방식</a></li>
+    </ul>
+    <p>유럽경제지역(EEA), 영국, 스위스 이용자에게는 광고 표시 전에 동의 화면이 나타나며, 앱 설정에서 선택을 바꿀 수 있습니다. 기기 설정 &gt; Google &gt; 광고에서 광고 ID를 재설정하거나 삭제해 맞춤 광고를 제한할 수 있습니다.</p>
+
+    <h2>5. 보관 및 삭제</h2>
+    <p>기기 안에 저장된 정보는 앱을 삭제하면 함께 삭제됩니다. 개발자는 이용자 정보를 보관하지 않으므로 별도로 삭제를 요청할 정보가 없습니다. Google이 수집한 광고 관련 정보는 Google의 정책에 따라 관리됩니다.</p>
+
+    <h2>6. 아동</h2>
+    <p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+    <h2>7. 이용자의 권리</h2>
+    <p>이용자는 관련 법령(대한민국 개인정보 보호법, EU GDPR, 미국 캘리포니아 CCPA 등)에 따라 자신의 정보에 대한 열람·정정·삭제·처리 정지 등을 요청할 수 있습니다. 개발자는 이용자 정보를 보유하지 않으며, 광고 관련 요청은 위 Google 링크를 통해 할 수 있습니다. 문의는 아래 연락처로 보내 주세요.</p>
+
+    <h2>8. 방침 변경</h2>
+    <p>이 방침이 바뀌면 이 페이지에 게시하고 시행일을 갱신합니다.</p>
+
+    <h2>9. 문의</h2>
+    <p>개발자: susuim<br>이메일: <a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a></p>
+  </section>
+
+  <!-- ========== 日本語 ========== -->
+  <section class="lang" id="ja" lang="ja">
+    <p class="meta">施行日：2026年12月13日</p>
+    <p>susuim（以下「開発者」）は、Androidアプリ QuietLens（パッケージ名 <code>com.susuim.quietlens</code>、以下「本アプリ」）を提供し、利用者の個人情報を大切に扱います。本ポリシーでは、本アプリが扱う情報とその方法を説明します。</p>
+
+    <h2>1. 概要</h2>
+    <div class="card">
+      <ul>
+        <li>本アプリには会員登録・ログインはなく、開発者が利用者の個人情報を収集したりサーバーへ送信したりすることはありません。</li>
+        <li>アプリの設定は利用者の端末内にのみ保存されます。</li>
+        <li>本アプリは無料で、Google AdMob の広告を表示します。広告のために Google が広告IDなどの情報を収集する場合があります。</li>
+      </ul>
+    </div>
+
+    <h2>2. 端末内でのみ処理する情報</h2>
+    <p>以下の情報は機能に必要な範囲で端末内でのみ使用され、開発者へ送信されません。</p>
+    <table>
+      <tr><th>情報</th><th>用途</th></tr>
+      <tr><td>アプリ設定（自動ミュートのオン/オフ、下げる音の種類、イヤホン・通話中の例外、テーマ、言語、無音撮影の状態）</td><td>設定の保持</td></tr>
+      <tr><td>音を下げる前の音量・着信音モード</td><td>カメラ使用終了後に元の音へ戻す</td></tr>
+      <tr><td>カメラが使用中かどうか（カメラが開いた・閉じたという信号）</td><td>カメラ使用中のみ音を下げる。本アプリはカメラ映像や写真にはアクセスしません。</td></tr>
+      <tr><td>画面に表示中のアプリ名（任意の「使用状況へのアクセス」を許可した場合のみ）</td><td>カメラを使っているのがカメラアプリかを確認。保存・送信はしません。</td></tr>
+      <tr><td>端末のOSビルド情報</td><td>OS更新後にシャッター音設定が元に戻ったかを確認して通知</td></tr>
+    </table>
+
+    <h2>3. 権限</h2>
+    <table>
+      <tr><th>権限</th><th>用途</th></tr>
+      <tr><td>おやすみモードへのアクセス</td><td>カメラ使用中の着信音モード変更</td></tr>
+      <tr><td>通知</td><td>自動ミュートの状態表示、シャッター音設定の案内</td></tr>
+      <tr><td>フォアグラウンドサービス、起動完了の受信</td><td>カメラ使用の検知の維持、再起動後の音の復元</td></tr>
+      <tr><td>使用状況へのアクセス（任意）</td><td>カメラアプリかどうかの判定精度の向上</td></tr>
+      <tr><td>Shizuku 連携（任意）</td><td>利用者が自ら起動した場合のみ、端末のシャッター音強制設定1件（<code>csc_pref_camera_forced_shuttersound_key</code>）の変更に使用。その他のコマンドは実行しません。</td></tr>
+      <tr><td>インターネット、広告ID</td><td>Google AdMob 広告の表示</td></tr>
+    </table>
+
+    <h2>4. 広告（Google AdMob）</h2>
+    <p>本アプリは Google LLC の AdMob で広告を表示します。その際、Google は広告ID、IPアドレス、端末情報、広告の表示・クリック情報などを収集・利用する場合があり、その取り扱いは Google のポリシーに従います。</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google プライバシーポリシー</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google によるパートナーのサイトやアプリの情報の使用</a></li>
+    </ul>
+    <p>欧州経済領域（EEA）、英国、スイスの利用者には広告表示前に同意画面が表示され、アプリの設定から選択を変更できます。端末の設定 &gt; Google &gt; 広告 から広告IDをリセットまたは削除し、パーソナライズ広告を制限できます。</p>
+
+    <h2>5. 保管と削除</h2>
+    <p>端末内に保存された情報は、本アプリを削除すると同時に削除されます。開発者は利用者の情報を保管しないため、別途削除を依頼いただく情報はありません。Google が収集した広告関連情報は Google のポリシーに従って管理されます。</p>
+
+    <h2>6. 子ども</h2>
+    <p>本アプリは13歳未満の子どもを対象としておらず、子どもの個人情報を意図的に収集しません。</p>
+
+    <h2>7. 利用者の権利</h2>
+    <p>利用者は、適用される法令（日本の個人情報保護法、EU GDPR、米国カリフォルニア州 CCPA など）に基づき、自己の情報の開示・訂正・削除・利用停止などを求めることができます。開発者は利用者の情報を保有していません。広告に関するご依頼は上記の Google のリンクからお手続きください。お問い合わせは下記までご連絡ください。</p>
+
+    <h2>8. 本ポリシーの変更</h2>
+    <p>本ポリシーを変更する場合は、本ページに掲載し施行日を更新します。</p>
+
+    <h2>9. お問い合わせ</h2>
+    <p>開発者：susuim<br>メール：<a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a></p>
+  </section>
+
+  <!-- ========== English ========== -->
+  <section class="lang" id="en" lang="en">
+    <p class="meta">Effective date: December 13, 2026</p>
+    <p>susuim ("the developer") provides the Android app QuietLens (package name <code>com.susuim.quietlens</code>, "the app") and takes your privacy seriously. This policy explains what information the app handles and how.</p>
+
+    <h2>1. Summary</h2>
+    <div class="card">
+      <ul>
+        <li>The app has no sign-up or login. The developer does not collect your personal information or send it to any server.</li>
+        <li>App settings are stored only on your device.</li>
+        <li>The app is free and shows ads from Google AdMob. Google may collect some information, such as your advertising ID, to serve ads.</li>
+      </ul>
+    </div>
+
+    <h2>2. Information processed only on your device</h2>
+    <p>The following information is used only on your device, only as far as the app's features need it, and is never sent to the developer.</p>
+    <table>
+      <tr><th>Information</th><th>Purpose</th></tr>
+      <tr><td>App settings (auto-mute on/off, which sounds to lower, headphone and in-call exceptions, theme, language, Silent shutter status)</td><td>Keeping your settings</td></tr>
+      <tr><td>Volume levels and ringer mode before they are lowered</td><td>Restoring your original sound after the camera closes</td></tr>
+      <tr><td>Whether a camera is in use (a signal that a camera opened or closed)</td><td>Lowering sound only while a camera is in use. The app never accesses the camera image or your photos.</td></tr>
+      <tr><td>The name of the app currently on screen (only if you grant the optional Usage access)</td><td>Checking that the app using the camera is a camera app. It is not stored or transmitted.</td></tr>
+      <tr><td>Your device's OS build information</td><td>Detecting whether the shutter sound setting was reset by an OS update, and notifying you</td></tr>
+    </table>
+
+    <h2>3. Permissions</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td>Do Not Disturb access</td><td>Changing the ringer mode while the camera is in use</td></tr>
+      <tr><td>Notifications</td><td>Showing auto-mute status and shutter-setting notices</td></tr>
+      <tr><td>Foreground service, boot completed</td><td>Keeping camera detection running and restoring sound after a reboot</td></tr>
+      <tr><td>Usage access (optional)</td><td>More accurate detection of camera apps</td></tr>
+      <tr><td>Shizuku integration (optional)</td><td>Used only when you start it yourself, to change one device setting for the forced shutter sound (<code>csc_pref_camera_forced_shuttersound_key</code>). No other commands are run.</td></tr>
+      <tr><td>Internet, advertising ID</td><td>Showing Google AdMob ads</td></tr>
+    </table>
+
+    <h2>4. Advertising (Google AdMob)</h2>
+    <p>The app shows ads through AdMob, provided by Google LLC. Google may collect and use information such as your advertising ID, IP address, device information, and ad views and clicks. This is governed by Google's policies.</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
+    </ul>
+    <p>Users in the European Economic Area, the UK and Switzerland see a consent form before any ads are shown, and can change their choice in the app's settings. You can reset or delete your advertising ID in your device's Settings &gt; Google &gt; Ads to limit personalized ads.</p>
+
+    <h2>5. Retention and deletion</h2>
+    <p>Information stored on your device is deleted when you uninstall the app. The developer keeps no user information, so there is nothing for you to request deletion of from the developer. Advertising information collected by Google is handled under Google's policies.</p>
+
+    <h2>6. Children</h2>
+    <p>The app is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+    <h2>7. Your rights</h2>
+    <p>Depending on where you live (for example under the EU GDPR or the California CCPA), you may have the right to access, correct, delete or restrict the processing of your information. The developer holds no user information; for advertising-related requests, please use the Google links above. For any questions, contact us below.</p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+    <h2>9. Contact</h2>
+    <p>Developer: susuim<br>Email: <a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a></p>
+  </section>
+</div>
+
+<script>
+  (function () {
+    var tabs = document.querySelectorAll('.tabs button');
+    function show(lang) {
+      tabs.forEach(function (b) { b.setAttribute('aria-selected', b.dataset.lang === lang ? 'true' : 'false'); });
+      document.querySelectorAll('section.lang').forEach(function (s) { s.classList.toggle('active', s.id === lang); });
+      document.documentElement.lang = lang;
+    }
+    tabs.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.lang); }); });
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = (navigator.language || 'en').slice(0, 2);
+    var pick = ['ko', 'ja', 'en'].indexOf(q) >= 0 ? q : (['ko', 'ja'].indexOf(nav) >= 0 ? nav : 'en');
+    show(pick);
+  })();
+</script>
+</body>
+</html>
